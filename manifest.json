@@ -1,0 +1,12 @@
+{
+  "display_name": "Greyhaven Core",
+  "loading_order": 870,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Greyhaven",
+  "version": "0.1.0-alpha.1",
+  "auto_update": false
+}
