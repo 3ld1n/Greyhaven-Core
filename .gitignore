@@ -1,0 +1,13 @@
+node_modules/
+.env*
+*.log
+*.zip
+*.bundle
+*.bak
+.DS_Store
+coverage/
+data/
+exports/
+backups/
+local/
+__pycache__/
